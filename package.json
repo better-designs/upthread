@@ -1,0 +1,31 @@
+{
+  "name": "upthread",
+  "type": "module",
+  "private": false,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.9.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  },
+  "version": "0.1.0",
+  "description": "Find Reddit threads where buyers ask for a tool like yours, and answer them honestly from your own account.",
+  "license": "MIT",
+  "bin": {
+    "upthread": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/better-designs/upthread"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
